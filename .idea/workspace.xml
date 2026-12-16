@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b119d60c-7d5e-4a80-addd-ca7f5654850b" name="Changes" comment="" />
+    <list default="true" id="b119d60c-7d5e-4a80-addd-ca7f5654850b" name="Changes" comment="Change folder name" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -12,11 +12,71 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
   <component name="JsbtTreeLayoutManager">
     <layout place="tools.popupGrunt">
       <scroll-view-position x="0" y="0" />
     </layout>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1521849827756037" />
+      <entry key="MS500" value="1.9555780014109114" />
+      <entry key="S2" value="4.242488333681303" />
+      <entry key="S5" value="6.455795858687466" />
+      <entry key="S10" value="7.951464192995014" />
+      <entry key="S30" value="9.670791441587806" />
+      <entry key="S60" value="10.28063242113521" />
+      <entry key="M2" value="10.625028181469935" />
+      <entry key="M5" value="10.846114441862102" />
+      <entry key="M10" value="10.92238771058874" />
+      <entry key="M15" value="10.94810816960935" />
+      <entry key="M30" value="10.973978547829576" />
+      <entry key="H1" value="10.98697031712949" />
+      <entry key="H2" value="10.993480410268242" />
+      <entry key="H4" value="10.996739016920438" />
+      <entry key="D1" value="10.999456337693575" />
+      <entry key="W1" value="10.999922329911051" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.1072875955724486" />
+      <entry key="MS500" value="1.9419175547907723" />
+      <entry key="S2" value="4.234191816772712" />
+      <entry key="S5" value="6.449671941721538" />
+      <entry key="S10" value="7.946732242827289" />
+      <entry key="S30" value="9.668258654005392" />
+      <entry key="S60" value="10.27916471613169" />
+      <entry key="M2" value="10.62423461612383" />
+      <entry key="M5" value="10.845781291875445" />
+      <entry key="M10" value="10.922218389907535" />
+      <entry key="M15" value="10.947994669399897" />
+      <entry key="M30" value="10.973921485412925" />
+      <entry key="H1" value="10.98694170738357" />
+      <entry key="H2" value="10.993466085703151" />
+      <entry key="H4" value="10.99673184970762" />
+      <entry key="D1" value="10.999455142472733" />
+      <entry key="W1" value="10.999922159148424" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
@@ -35,10 +95,12 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.go.analysis.ui.options.defaults": "true",
+    "RunOnceActivity.go.application.removed.from.services": "true",
     "RunOnceActivity.go.formatter.settings.were.checked": "true",
     "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
     "last_opened_file_path": "C:/GitHub/lyrics/Герої майбутніх світів/Чорний клинок",
     "node.js.detected.package.eslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -54,8 +116,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-gosdk-63c95d513abe-08e7ff217c2b-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-262.10968.67" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-GO-262.10968.67" />
+        <option value="bundled-gosdk-63c95d513abe-57f1b89dcace-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-263.7307.211" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-GO-263.7307.211" />
       </set>
     </attachedChunks>
   </component>
@@ -71,5 +133,9 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Change folder name" />
+    <option name="LAST_COMMIT_MESSAGE" value="Change folder name" />
   </component>
 </project>
